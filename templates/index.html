@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ menu.hotel_name }} Menu</title>
+</head>
+<body>
+    <div style="max-width: 500px; margin: 50px auto; font-family: sans-serif;">
+        <h1 style="color: #d32f2f;">{{ menu.hotel_name }}</h1>
+        <h2>Today's Menu</h2>
+        
+        <ul style="list-style-type: none; padding: 0;">
+            {% for item in menu.food_items %}
+                <li style="border-bottom: 1px solid #ddd; padding: 10px 0; display: flex; justify-content: space-between;">
+                    <span><strong>{{ item.name }}</strong></span>
+                    <span style="color: green;">{{ item.price }}</span>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
